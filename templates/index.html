@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ai medical data normalisation tool</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+
+<h1>ai medical data normalisation tool</h1>
+
+<!-- Upload Section -->
+<div class="card">
+    <h2>upload medical document</h2>
+    <input type="file" id="fileInput">
+    <br><br>
+    <button onclick="analyzeDocument()">analyze</button>
+    <p id="status"></p>
+</div>
+
+<!-- Results Section -->
+<div class="card">
+    <h2>results</h2>
+
+    <p><strong>Patient:</strong> <span id="patient">-</span></p>
+    <p><strong>Diagnosis:</strong> <span id="diagnosis">-</span></p>
+    <p><strong>Medications:</strong> <span id="medications">-</span></p>
+    <p><strong>Procedures:</strong> <span id="procedures">-</span></p>
+</div>
+
+<!-- FHIR Output -->
+<div class="card">
+    <h2>FHIR structured output</h2>
+    <pre id="fhirOutput">{}</pre>
+</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
